@@ -1,0 +1,28 @@
+.details {
+  padding: 1.5rem;
+}
+
+h3 {
+  font-size: 2rem;
+  margin-bottom: 1ch;
+}
+
+h4 {
+  font-size: 1.5rem;
+  margin-bottom: 2ch;
+}
+
+p {
+  font-style: bold;
+}
+
+button {
+  padding: 0.5rem;
+  margin-top: 2ch;
+  width: 40vw;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #535353;
+}

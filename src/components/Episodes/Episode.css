@@ -1,0 +1,19 @@
+.episode ul {
+  display: grid;
+  gap: 1ch;
+  color: #fff9f9;
+  list-style-type: none;
+  padding: 0.25rem;
+  font-style: bold;
+}
+
+.episode li {
+  padding: 1ch;
+  border-bottom: 0.5px solid #313131;
+}
+
+.episode li:hover {
+  cursor: pointer;
+
+  background-color: #313131;
+}
